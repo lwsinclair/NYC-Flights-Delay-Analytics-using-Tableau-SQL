@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_airlines_delay",
+  "source_file": "3 Group9_NYC_SQL.sas",
+  "source_blob_sha": "fa5d0793346f960136b5170e44d31d6303a884a7",
+  "source_commit": "fa5d0793346f960136b5170e44d31d6303a884a7",
+  "tier": "real_data",
+  "notes": "PROC SQL query 1 from Group9_NYC_SQL.sas: average departure and arrival delay by airline. External LIBNAME to local disk replaced with inline DATALINES mock for AIRLINES (10 rows) and FLIGHTS (15 rows). SQL rewritten with explicit INNER JOIN and qualified column references to resolve Jenner ambiguous-column issue; logic is identical to original."
+}

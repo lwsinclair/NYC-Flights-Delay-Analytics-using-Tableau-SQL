@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-12T18:27:00Z",
+  "_captured_run_id": "r_019ebd127ac771c1a5b6474e635eac52",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Table work.destination_delay created.",
+    "PROC PRINT completed: 14 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

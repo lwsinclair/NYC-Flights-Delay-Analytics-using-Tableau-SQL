@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_delay_over_time",
+  "source_file": "3 Group9_NYC_SQL.sas",
+  "source_blob_sha": "fa5d0793346f960136b5170e44d31d6303a884a7",
+  "source_commit": "fa5d0793346f960136b5170e44d31d6303a884a7",
+  "tier": "real_data",
+  "notes": "PROC SQL query 4 from Group9_NYC_SQL.sas: flight count and average delay broken out by airport, carrier, month, day, and hour. External LIBNAME replaced with inline DATALINES mock for AIRPORTS (3 rows), AIRLINES (5 rows), and FLIGHTS (15 rows across 2 months). SQL rewritten with INNER JOIN; logic is identical to original."
+}

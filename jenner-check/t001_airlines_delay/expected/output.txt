@@ -1,0 +1,10 @@
+                                         NYC Flights - Average Delay by Airline                                         
+
+  Obs  CARRIERNAME                AIRLINES  DEPARTUREDELAY  ARRIVALDELAY     TOTALDELAY
+    1  MQ           Envoy Air                           15            20             35
+    2  WN           Southwest Airlines Co.               8             6             14
+    3  DL           Delta Air Lines Inc.                 4  9.3333333333  13.3333333333
+    4  AA           American Airlines Inc.               7             5             12
+    5  B6           JetBlue Airways                      3  3.6666666667   6.6666666667
+    6  UA           United Air Lines Inc.                3             1              4
+

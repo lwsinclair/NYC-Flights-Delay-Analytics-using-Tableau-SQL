@@ -1,0 +1,19 @@
+                                    NYC Flights - Average Delay Over Time by Airport                                    
+
+  Obs          AIRPORTNAME  CARRIERNAME            AIRLINESNAME  MONTH  DAY  HOUR  NO_OF_FLIGHTS  DEPARTUREDELAY  ARRIVALDELAY  AVERAGEDELAY
+    1  John F Kennedy Intl  AA           American Airlines Inc.      1    1     8              1              14            13            27
+    2  John F Kennedy Intl  AA           American Airlines Inc.      1    1    12              1               5             8            13
+    3  John F Kennedy Intl  B6           JetBlue Airways             1    1     6              1               3             9            12
+    4  John F Kennedy Intl  B6           JetBlue Airways             1    1    10              1              -4            -3            -7
+    5  John F Kennedy Intl  DL           Delta Air Lines Inc.        1    1     7              1               5            10            15
+    6  John F Kennedy Intl  DL           Delta Air Lines Inc.        1    2     7              1              -2             3             1
+    7  John F Kennedy Intl  AA           American Airlines Inc.      2    2     8              1              20            18            38
+    8  John F Kennedy Intl  B6           JetBlue Airways             2    2     6              1              10             5            15
+    9  La Guardia           AA           American Airlines Inc.      1    1     8              1              22            12            34
+   10  La Guardia           AA           American Airlines Inc.      1    2     8              1              -5            -3            -8
+   11  La Guardia           DL           Delta Air Lines Inc.        1    1     9              1               9            15            24
+   12  La Guardia           DL           Delta Air Lines Inc.        2    2     9              1              15            12            27
+   13  Newark Liberty Intl  UA           United Air Lines Inc.       1    1     9              1               4            -1             3
+   14  Newark Liberty Intl  UA           United Air Lines Inc.       2    1    10              1               2             3             5
+   15  Newark Liberty Intl  WN           Southwest Airlines Co.      2    1    10              1               8             6            14
+

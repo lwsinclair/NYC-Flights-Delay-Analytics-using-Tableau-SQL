@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_destination_delay",
+  "source_file": "3 Group9_NYC_SQL.sas",
+  "source_blob_sha": "fa5d0793346f960136b5170e44d31d6303a884a7",
+  "source_commit": "fa5d0793346f960136b5170e44d31d6303a884a7",
+  "tier": "real_data",
+  "notes": "PROC SQL query 2 from Group9_NYC_SQL.sas: route-level delay aggregation by origin airport, destination, and carrier. External LIBNAME replaced with inline DATALINES mock for AIRLINES (5 rows) and FLIGHTS (14 rows). SQL rewritten with INNER JOIN and qualified GROUP BY; logic is identical to original."
+}
